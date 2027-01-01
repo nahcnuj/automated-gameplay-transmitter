@@ -5,8 +5,24 @@ updates:
     schedule:
       interval: "daily"
     cooldown:
-      default-days: 5
-      semver-major-days: 30
+      default-days: 3
+      semver-major-days: 90
+      semver-minor-days: 7
+      semver-patch-days: 3
+    groups:
+      patch:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - patch
+  - package-ecosystem: "bun"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 3
+      semver-major-days: 90
       semver-minor-days: 7
       semver-patch-days: 3
     groups:
