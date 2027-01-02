@@ -24,6 +24,7 @@ updates:
           - "@types/react"
           - "@types/react-*"
         update-types:
+          - minor
           - patch
       patch:
         applies-to: version-updates
